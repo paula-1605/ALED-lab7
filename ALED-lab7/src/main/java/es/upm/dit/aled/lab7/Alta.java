@@ -46,6 +46,7 @@ public class Alta extends HttpServlet {
 	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse response)
 	 */
 	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		
 		// recuperar parámetros
 		String nombre=request.getParameter("nombre");
 		String apellidos=request.getParameter("apellidos");
