@@ -17,7 +17,7 @@ import java.util.List;
  /**
  * Servlet implementation class Baja
  */
-@WebServlet("/Baja")
+@WebServlet("/baja")
 public class Baja extends HttpServlet {
     @Override
     public void init() {
